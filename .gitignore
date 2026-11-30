@@ -1,0 +1,12 @@
+.godot/
+*.import
+*.tmp
+*.blend1
+exports/
+.tools/
+
+# Pacotes reproduzíveis de apresentação e cópia compactada dos originais
+/apresentacao/*.exe
+/apresentacao/*.zip
+/apresentacao/*.pck
+/arquivos blender usados no ecoville(jogo).zip
