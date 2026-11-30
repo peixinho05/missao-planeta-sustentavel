@@ -10,3 +10,10 @@ exports/
 /apresentacao/*.zip
 /apresentacao/*.pck
 /arquivos blender usados no ecoville(jogo).zip
+
+# Versionar apenas o projeto jogável e os modelos originais.
+/*
+!/.gitignore
+!/game/
+!/art_source/
+/game/tests/
