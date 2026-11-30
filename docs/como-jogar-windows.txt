@@ -1,0 +1,10 @@
+Missão Planeta Sustentável — edição Windows x64 para testes
+
+Extraia todos os arquivos para uma pasta e abra EcoVille.exe. Mantenha EcoVille.pck ao lado dele.
+Escolha Explorar EcoVille e entre na praça. Clique nos resíduos para guardá-los. O inventário começa com três espaços. Na estação de coleta, escolha um item e depois seu coletor. Procure três retalhos e leve-os à missão da sacola para obter seis espaços.
+Use WASD para mover a câmera, a roda para aproximar e R para centralizar. Tab percorre os botões e Enter ativa a escolha. F2 lê os textos do painel quando o Windows oferece uma voz em português. Pressione novamente para interromper.
+A primeira coleta rende 50 EcoPoints. Na cidade, construa o centro de coleta ou explore a casa para conhecer Gota. As ações de água liberam a missão de energia. Consulte seu diário para acompanhar as conquistas.
+O jogo salva o progresso localmente. A coleta de dados educacionais começa desligada. As configurações incluem volume, movimento reduzido e fundo escuro.
+No Diário do Guardião, escolha Como está EcoVille? para ver os seis indicadores da cidade.
+Para cultivar o jardim com Flora, abra o Diário do Guardião e escolha Cidade Verde. Plante e regue os três canteiros para ver o resultado na praça.
+No diário, Mobilidade Sustentável permite escolher caminhada ou bicicleta. Complete dois trajetos sinalizados com Eco. A primeira viagem abre a ciclovia e a segunda rende 15 EcoPoints.

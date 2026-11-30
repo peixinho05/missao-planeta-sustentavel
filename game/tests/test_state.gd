@@ -1,0 +1,20 @@
+extends SceneTree
+
+func _initialize() -> void:
+	var state = load("res://scripts/core/game_state.gd").new()
+	assert(state.coins == 0)
+	assert(state.complete_recycling() == 50)
+	assert(state.coins == 50)
+	assert(state.complete_recycling() == 30)
+	assert(state.coins == 80)
+	assert(state.install_recycling_center())
+	assert(state.coins == 30)
+	assert(not state.install_recycling_center())
+	assert(state.cleanliness() == 80)
+	var restored = load("res://scripts/core/game_state.gd").new()
+	assert(restored.load_progress())
+	assert(restored.coins == 30 and restored.recycling_complete and restored.recycling_center)
+	state.free()
+	restored.free()
+	print("PASS: recompensa, construção e recuperação")
+	quit()
